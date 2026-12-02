@@ -7,3 +7,4 @@ app.get("/user", (req, res) => {
   eval(req.query.cmd); // SAST trap #2: eval() con input externo
   res.send(query);
 });
+const AWS_KEY = "ALKSDJKLASDKJASKDJASJDKJADSJ;"
